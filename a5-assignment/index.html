@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A5 Assignment</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+        @keyframes marquee {
+            from{
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        .marquee-ani {
+            animation: marquee 10s linear infinite;
+        }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="flex items-center w-[95vw] my-[0] mx-[auto] h-[70px] p-3 justify-between"
+    >
+      <div class="part1 flex items-center gap-[40px]">
+        <img
+          class="w-[100px]"
+          src="https://imgs.search.brave.com/tzqnRkMQpFVWf-c1-1PAf9NfEGmYTLBsnj2I_GlTsz4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDkvRHJpYmJibGUt/TG9nby01MDB4Mjgx/LnBuZw"
+          alt=""
+        />
+
+        <div class="links flex items-center gap-[40px] font-medium">
+          <p>Explore <i class="ri-arrow-drop-down-line"></i></p>
+          <p>Hire a Design <i class="ri-arrow-drop-down-line"></i></p>
+          <p>Find Jop</p>
+          <p>Blog</p>
+        </div>
+      </div>
+
+      <div class="part2 flex gap-3">
+        <button class="py-[10px] px-[30px] font-medium rounded-4xl">
+          Sign Up
+        </button>
+        <button
+          class="py-[10px] px-[30px] font-medium bg-black rounded-4xl text-white"
+        >
+          Login
+        </button>
+      </div>
+    </nav>
+
+    <section
+      class="w-full h-[60vh] flex items-center justify-center text-center mt-[50px] flex-col gap-6"
+    >
+      <div class="flex flex-col gap-6">
+        <h1 class="text-7xl font-['PlayfairDisplay']">
+          Discover the world's <br />
+          top designers
+        </h1>
+
+        <p class="text-xl">
+          Explore work from the most talented and accomplished designers <br />
+          ready to take on your next project
+        </p>
+      </div>
+      <div class="relative w-[50%] h-[60px]">
+        <input class="placeholder:text-gray-400 w-full h-full bg-[#F5F5F5] p-4 rounded-4xl outline-none" type="text" placeholder="We are You Looking for" />
+
+        <h2  class="absolute right-[13%] top-4 font-medium text-[18px] ">Short <i class="ri-arrow-drop-down-line"></i></h2>
+        <i class="ri-search-line bg-pink-400 px-3 py-2 rounded-full text-white absolute top-2 right-[5%]"></i>
+      </div>
+
+      <div class="flex gap-7 items-center">
+        <h3 class="text-gray-400 font-medium">Trending Searching</h3>
+
+        <p class="p-3 bg-[#F5F5F5] rounded-4xl text-[15px]">Landing Page</p>
+        <p class="p-3 bg-[#F5F5F5] rounded-4xl text-[15px]"">e-commerce</p>
+        <p class="p-3 bg-[#F5F5F5] rounded-4xl text-[15px]"">mobile app</p>
+        <p class="p-3 bg-[#F5F5F5] rounded-4xl text-[15px]"">logo design</p>
+        <p class="p-3 bg-[#F5F5F5] rounded-4xl text-[15px]"">dashboard</p>
+        <p class="p-3 bg-[#F5F5F5] rounded-4xl text-[15px]"">icons</p>
+      </div>
+    </section>
+
+
+    <section class="flex items-center mt-[20px] justify-between p-5">
+        <div>
+            <h2 class="py-[10px] px-[20px] border border-gray-400 rounded-2xl">Popular <i class="ri-arrow-drop-down-line"></i></h2>
+        </div>
+
+        <div class="flex gap-10 items-center">
+            <p class="p-2 rounded-xl font-medium bg-[#F5F5F5] ">Discover</p>
+            <p>Animation</p>
+            <p>Branding</p>
+            <p>illustration</p>
+            <p>Mobile</p>
+            <p>print</p>
+            <p>ProductDesign</p>
+            <p>typography</p>
+            <p>Web Design</p>
+        </div>
+
+        <div>
+            <h2 class="py-[10px] px-[20px] border border-gray-400 rounded-4xl"><i class="ri-equalizer-line"></i> Filters</h2>
+        </div>
+    </section>
+  <section class="grid grid-rows-3 grid-cols-4 min-h-screen w-full gap-4 p-6 ">
+ 
+        <!-- Row 1 -->
+        <div class="col-start-1 col-end-2 row-start-1 row-end-2 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=1" alt="">
+                    <h2 class="text-sm font-medium">Upnow Studio</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 31</p>
+                    <p><i class="ri-eye-line"></i> 6.6k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Fitness App Design</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-2 col-end-3 row-start-1 row-end-2 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=2" alt="">
+                    <h2 class="text-sm font-medium">FANCY</h2>
+                    <p class="bg-blue-500 text-white uppercase text-xs px-2 py-0.5 rounded">Team</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 245</p>
+                    <p><i class="ri-eye-line"></i> 12k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Laptop UI Concept</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-3 col-end-4 row-start-1 row-end-2 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=3" alt="">
+                    <h2 class="text-sm font-medium">Extej UI UX</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 187</p>
+                    <p><i class="ri-eye-line"></i> 9.2k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Mobile UX Design</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-4 col-end-5 row-start-1 row-end-2 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=4" alt="">
+                    <h2 class="text-sm font-medium">Emote</h2>
+                    <p class="bg-blue-500 text-white uppercase text-xs px-2 py-0.5 rounded">Team</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 92</p>
+                    <p><i class="ri-eye-line"></i> 4.1k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Creative Illustration</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- Row 2 -->
+        <div class="col-start-1 col-end-2 row-start-2 row-end-3 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=5" alt="">
+                    <h2 class="text-sm font-medium">Victa Ville</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 310</p>
+                    <p><i class="ri-eye-line"></i> 18k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Dashboard Analytics</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-2 col-end-3 row-start-2 row-end-3 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=6" alt="">
+                    <h2 class="text-sm font-medium">Bonsai</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 78</p>
+                    <p><i class="ri-eye-line"></i> 3.4k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Web Design Concept</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-3 col-end-4 row-start-2 row-end-3 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=7" alt="">
+                    <h2 class="text-sm font-medium">Type08 Studio</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 421</p>
+                    <p><i class="ri-eye-line"></i> 22k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Typography Poster</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-4 col-end-5 row-start-2 row-end-3 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1616469829581-73993eb86b02?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=8" alt="">
+                    <h2 class="text-sm font-medium">Ronus IT UX</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 156</p>
+                    <p><i class="ri-eye-line"></i> 7.8k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">E-commerce UI Kit</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- Row 3 -->
+        <div class="col-start-1 col-end-2 row-start-3 row-end-4 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=9" alt="">
+                    <h2 class="text-sm font-medium">Echo Design</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 203</p>
+                    <p><i class="ri-eye-line"></i> 11k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Minimal App UI</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-2 col-end-3 row-start-3 row-end-4 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=10" alt="">
+                    <h2 class="text-sm font-medium">Spark Studio</h2>
+                    <p class="bg-blue-500 text-white uppercase text-xs px-2 py-0.5 rounded">Team</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 89</p>
+                    <p><i class="ri-eye-line"></i> 5.5k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Product Design</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-3 col-end-4 row-start-3 row-end-4 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=11" alt="">
+                    <h2 class="text-sm font-medium">Flux Agency</h2>
+                    <p class="bg-gray-500 text-white uppercase text-xs px-2 py-0.5 rounded">Pro</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 374</p>
+                    <p><i class="ri-eye-line"></i> 19k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Dev Portfolio</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="col-start-4 col-end-5 row-start-3 row-end-4 w-full h-full overflow-hidden flex flex-col gap-3 border border-gray-100 rounded-xl relative group">
+            <img class="w-full h-[90%] object-cover rounded-lg" src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800&h=600&fit=crop" alt="">
+            <div class="flex items-center justify-between px-2">
+                <div class="flex gap-2 items-center">
+                    <img class="w-[30px] rounded-full" src="https://i.pravatar.cc/100?img=12" alt="">
+                    <h2 class="text-sm font-medium">Zenith Labs</h2>
+                    <p class="bg-blue-500 text-white uppercase text-xs px-2 py-0.5 rounded">Team</p>
+                </div>
+                <div class="flex items-center gap-3 text-sm text-gray-500">
+                    <p><i class="ri-heart-line"></i> 512</p>
+                    <p><i class="ri-eye-line"></i> 28k</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent absolute translate-y-full group-hover:translate-y-[-40px] bottom-0 left-0 w-full h-[80px] transition-all duration-300 px-3">
+                <h2 class="text-lg text-white">Brand Identity</h2>
+                <div class="flex items-center gap-2">
+                    <i class="ri-heart-line py-2 px-3 bg-white rounded-full"></i>
+                    <i class="ri-bookmark-line bg-white rounded-full py-2 px-3"></i>
+                </div>
+            </div>
+        </div>
+ 
+    </section>
+
+    <h3 class="text-center p-2 bg-black text-white mt-[20px] mx-auto w-fit rounded-4xl">Sign up to continue</h3>
+
+    <div class="overflow-hidden min-w-full flex  items-center shrink-0 whitespace-nowrap">
+
+   
+     <div class="h-[250px] flex items-center gap-4 shrink-0 w-full marquee-ani">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" class="h-[50px] w-[25%] object-contain" alt="Amazon">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="h-[50px] w-[25%] object-contain">
+    <img class="h-[50px] w-[25%] object-contain" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+    <img class="h-[50px] w-[25%] object-contain" src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Meta-Logo.png" alt="Meta">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="h-[20%] whi w-auto object-contain" alt="Apple">
+</div>
+
+ 
+     <div class="h-[250px] flex items-center gap-4 shrink-0 w-full marquee-ani">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" class="h-[50px] w-[25%] object-contain" alt="Amazon">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="h-[50px] w-[25%] object-contain">
+    <img class="h-[50px] w-[25%] object-contain" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+    <img class="h-[50px] w-[25%] object-contain" src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Meta-Logo.png" alt="Meta">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="h-[20%] whi w-auto object-contain" alt="Apple">
+</div>
+</div>
+
+    <footer>
+        <div class="flex w-[80vw] h-[60px] items-center justify-center gap-[70px] mx-auto">
+            <div class="part1">
+                <img class="w-[130px]" src="https://imgs.search.brave.com/tzqnRkMQpFVWf-c1-1PAf9NfEGmYTLBsnj2I_GlTsz4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDkvRHJpYmJibGUt/TG9nby01MDB4Mjgx/LnBuZw" alt="">
+            </div>
+
+            <div class="flex items-center gap-5">
+                <p>For designers</p>
+<p>Hire talent</p>
+<p>Inspiration</p>
+<p>Advertising</p>
+<p>Blog</p>
+<p>About</p>
+<p>Careers</p>
+<p>Support</p>
+            </div>
+
+            <div class="part3 flex items-center gap-3">
+                <i class="ri-twitter-x-line"></i>
+<i class="ri-instagram-line"></i>
+<i class="ri-facebook-line"></i>
+<i class="ri-linkedin-line"></i>
+            </div>
+        </div>
+
+        <div class="flex items-center my-[40px] justify-between w-[80vw] h-[50px] text-gray-400 mx-auto">
+            <div class="flex items-center gap-4">
+                <p>© 2025 Dribbble</p>
+<p>Terms</p>
+<p>Privacy</p>
+<p>Cookies</p>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <p>Jobs</p>
+<p>Designers</p>
+<p>Freelancers</p>
+<p>Tags</p>
+<p>Places</p>
+<p>Resources</p>
+            </div>
+        </div>
+
+    </footer>
+
+  </body>
+</html>
